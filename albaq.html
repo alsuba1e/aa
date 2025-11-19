@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سورة البقرة - لنا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Amiri', serif;
+            background: linear-gradient(135deg, #E8DDD5 0%, #D4B5A8 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 35px;
+            padding: 60px 50px;
+            box-shadow: 0 25px 70px rgba(195,138,126,0.25);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 55px;
+            padding-bottom: 40px;
+            border-bottom: 4px solid #E8DDD5;
+            position: relative;
+        }
+        
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #C38A7E, #D4B5A8);
+            border-radius: 2px;
+        }
+        
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 35px;
+            filter: drop-shadow(0 4px 12px rgba(195,138,126,0.2));
+        }
+        
+        .title {
+            font-size: 56px;
+            color: #C38A7E;
+            font-weight: 700;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(195,138,126,0.1);
+        }
+        
+        .subtitle {
+            font-size: 22px;
+            color: #A0937E;
+            font-weight: 400;
+            line-height: 2.2;
+        }
+        
+        .basmala {
+            text-align: center;
+            font-weight: 700;
+            color: #C38A7E;
+            font-size: 32px;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F1ED 100%);
+            border-radius: 22px;
+        }
+        
+        .ayat-container {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F1ED 100%);
+            border-right: 6px solid #C38A7E;
+            border-radius: 22px;
+            padding: 45px 50px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+            line-height: 2.8;
+            font-size: 26px;
+            color: #2D2D2D;
+            text-align: justify;
+        }
+        
+        .ayah-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #C38A7E, #D4B5A8);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 32px;
+            font-size: 16px;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 700;
+            margin: 0 8px;
+            box-shadow: 0 2px 8px rgba(195,138,126,0.3);
+            vertical-align: middle;
+        }
+        
+        .pdf-section {
+            background: linear-gradient(135deg, #FFFFFF 0%, #F5F1ED 100%);
+            border-radius: 22px;
+            padding: 50px;
+            margin: 40px 0;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+        }
+        
+        .pdf-icon {
+            font-size: 80px;
+            margin-bottom: 25px;
+        }
+        
+        .pdf-title {
+            font-size: 28px;
+            color: #C38A7E;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .pdf-description {
+            font-size: 20px;
+            color: #A0937E;
+            margin-bottom: 35px;
+            line-height: 1.8;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #C38A7E, #D4B5A8);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 22px;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(195,138,126,0.3);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(195,138,126,0.4);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 4px solid #E8DDD5;
+            position: relative;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #C38A7E, #D4B5A8);
+            border-radius: 2px;
+        }
+        
+        .footer-text {
+            font-size: 22px;
+            color: #C38A7E;
+            line-height: 2.1;
+            font-weight: 500;
+            margin-bottom: 25px;
+        }
+        
+        .tiktok-handle {
+            font-size: 18px;
+            color: #A0937E;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 500;
+            background: #E8DDD5;
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+            }
+            .title {
+                font-size: 42px;
+            }
+            .ayat-container {
+                font-size: 22px;
+                line-height: 2.4;
+                padding: 35px 30px;
+            }
+            .pdf-section {
+                padding: 35px 25px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <svg class="logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(100, 100)">
+                    <path d="M -30 -35 L -10 -35 L -10 -15 L 10 -15 L 10 5 L 30 5 L 30 25 L 10 25 L 10 35 L -10 35 L -10 15 L -30 15 Z" 
+                          fill="#C38A7E" opacity="0.85"/>
+                    <path d="M -20 -25 L -5 -25 L -5 -10 L 5 -10 L 5 0 L 20 0 L 20 15 L 5 15 L 5 25 L -5 25 L -5 10 L -20 10 Z" 
+                          fill="#D4B5A8" opacity="0.7"/>
+                    <circle cx="-30" cy="-35" r="4" fill="#A0937E"/>
+                    <circle cx="30" cy="5" r="4" fill="#A0937E"/>
+                    <circle cx="10" cy="35" r="4" fill="#A0937E"/>
+                    <circle cx="-10" cy="15" r="4" fill="#A0937E"/>
+                    <rect x="-2" y="-45" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <rect x="35" y="-8" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <rect x="-35" y="28" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <line x1="-30" y1="-35" x2="-10" y2="-35" stroke="#A0937E" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="30" y1="5" x2="30" y2="25" stroke="#A0937E" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="10" y1="35" x2="-10" y2="35" stroke="#A0937E" stroke-width="1.5" opacity="0.4"/>
+                </g>
+            </svg>
+            <h1 class="title">سورة البقرة</h1>
+            <p class="subtitle">اقْرَؤُوا سُورَةَ البَقَرَةِ، فإنَّ أخْذَها بَرَكَةٌ، وتَرْكَها حَسْرَةٌ، ولا تَسْتَطِيعُها البَطَلَةُ</p>
+        </div>
+
+        <div class="basmala">بِسْمِ اللَّهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+        
+        <div class="ayat-container">
+            ﴿الٓمٓ﴾ <span class="ayah-number">1</span> ﴿ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ﴾ <span class="ayah-number">2</span> ﴿ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ﴾ <span class="ayah-number">3</span> ﴿وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ﴾ <span class="ayah-number">4</span> ﴿أُو۟لَٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ﴾ <span class="ayah-number">5</span>
+        </div>
+        
+        <div class="pdf-section">
+            <div class="pdf-icon">📖</div>
+            <h2 class="pdf-title">السورة الكاملة</h2>
+            <p class="pdf-description">لقراءة سورة البقرة كاملة</p>
+            <a href="https://drive.google.com/file/d/1bSLGKjYIzKwlj0FOJy-XuDzCtAOhvWDu/view?usp=drivesdk" 
+               class="download-btn" 
+               target="_blank">
+                يرجى الضغط هنا
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p class="footer-text">
+                ﴿الَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ﴾
+            </p>
+            <p class="tiktok-handle">TikTok: e.i3l@</p>
+        </div>
+    </div>
+
+</body>
+</html>

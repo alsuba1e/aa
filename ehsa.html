@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إحسان - لنا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Amiri', serif;
+            background-color: #E8DDD5;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 35px;
+            padding: 60px 50px;
+            box-shadow: 0 25px 70px rgba(160, 147, 126, 0.15);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 55px;
+            padding-bottom: 40px;
+            border-bottom: 4px solid #E8DDD5;
+            position: relative;
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #A0937E, #C38A7E);
+            border-radius: 2px;
+        }
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 35px;
+        }
+        .title {
+            font-size: 56px;
+            color: #A0937E;
+            font-weight: 700;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+        .subtitle {
+            font-size: 24px;
+            color: #C38A7E;
+            font-weight: 600;
+            line-height: 2.2;
+            margin-bottom: 15px;
+        }
+        .charity-section {
+            background: #F5F1ED;
+            border-radius: 22px;
+            padding: 50px;
+            margin: 40px 0;
+            text-align: center;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+        }
+        .charity-description {
+            font-size: 22px;
+            color: #A0937E;
+            margin-bottom: 35px;
+            line-height: 2;
+        }
+        .donate-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #C38A7E, #D4B5A8);
+            color: white;
+            padding: 20px 60px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 26px;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(195, 138, 126, 0.3);
+        }
+        .donate-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(195, 138, 126, 0.4);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 4px solid #E8DDD5;
+            position: relative;
+        }
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #A0937E, #C38A7E);
+            border-radius: 2px;
+        }
+        .footer-text {
+            font-size: 20px;
+            color: #8B7E6F;
+            line-height: 2.1;
+            font-weight: 400;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+        .tiktok-handle {
+            font-size: 18px;
+            color: #A0937E;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 500;
+            background: #E8DDD5;
+            padding: 10px 20px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 30px;
+            }
+            .title {
+                font-size: 42px;
+            }
+            .charity-section {
+                padding: 35px 25px;
+            }
+            .donate-btn {
+                font-size: 22px;
+                padding: 18px 45px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <svg class="logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(100, 100)">
+                    <path d="M -30 -35 L -10 -35 L -10 -15 L 10 -15 L 10 5 L 30 5 L 30 25 L 10 25 L 10 35 L -10 35 L -10 15 L -30 15 Z" fill="#A0937E" opacity="0.85"/>
+                    <path d="M -20 -25 L -5 -25 L -5 -10 L 5 -10 L 5 0 L 20 0 L 20 15 L 5 15 L 5 25 L -5 25 L -5 10 L -20 10 Z" fill="#D4B5A8" opacity="0.7"/>
+                    <circle cx="-30" cy="-35" r="4" fill="#C38A7E"/>
+                    <circle cx="30" cy="5" r="4" fill="#C38A7E"/>
+                    <circle cx="10" cy="35" r="4" fill="#C38A7E"/>
+                    <circle cx="-10" cy="15" r="4" fill="#C38A7E"/>
+                    <rect x="-2" y="-45" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <rect x="35" y="-8" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <rect x="-35" y="28" width="4" height="4" rx="1" fill="#E8DDD5" opacity="0.6"/>
+                    <line x1="-30" y1="-35" x2="-10" y2="-35" stroke="#C38A7E" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="30" y1="5" x2="30" y2="25" stroke="#C38A7E" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="10" y1="35" x2="-10" y2="35" stroke="#C38A7E" stroke-width="1.5" opacity="0.4"/>
+                </g>
+            </svg>
+            <h1 class="title">إحسان</h1>
+            <p class="subtitle">ما نقص مال من صدقة</p>
+        </div>
+        <div class="charity-section">
+            <p class="charity-description">
+                مَثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٍ مِّائَةُ حَبَّةٍ ۗ وَاللَّهُ يُضَاعِفُ لِمَن يَشَآءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ
+            </p>
+            <a href="https://ehsan.sa" class="donate-btn" target="_blank">اضغط هنا</a>
+        </div>
+        <div class="footer">
+            <p class="footer-text">صنائع المعروف تقي مصارع السوء و الآفات و الهلكات، و أهل المعروف في الدنيا هم أهل المعروف في الآخرة</p>
+            <p class="tiktok-handle">TikTok: e.i3l@</p>
+        </div>
+    </div>
+    <script>
+        document.querySelector('.donate-btn').addEventListener('click', function() {
+            console.log('تم النقر على زر التبرع - اللهم تقبل من الجميع');
+        });
+    </script>
+</body>
+</html>

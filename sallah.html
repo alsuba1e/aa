@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصلاة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Amiri', serif;
+            background-color: #E8DDD5;
+            min-height: 100vh;
+            padding: 20px 10px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 0;
+            box-shadow: 0 10px 40px rgba(160, 147, 126, 0.2);
+        }
+        .header {
+            background: linear-gradient(135deg, #C38A7E 0%, #D4B5A8 100%);
+            text-align: center;
+            padding: 40px 30px;
+            margin-bottom: 0;
+            border-radius: 20px 20px 0 0;
+        }
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+        .title {
+            font-size: 36px;
+            color: white;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            font-size: 16px;
+            color: rgba(255,255,255,0.95);
+            font-weight: 400;
+            line-height: 1.7;
+        }
+        .section-container {
+            border-bottom: 1px solid #E8DDD5;
+        }
+        .section-header {
+            background: linear-gradient(135deg, #C38A7E 0%, #D4B5A8 100%);
+            color: white;
+            padding: 18px 30px;
+            margin: 0;
+        }
+        .section-header h2 {
+            font-size: 20px;
+            font-weight: 700;
+            font-family: 'Cairo', sans-serif;
+        }
+        .section-intro {
+            background: #F5F1ED;
+            padding: 18px 30px;
+            margin: 0;
+            border-bottom: 1px solid #E8DDD5;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #2D2D2D;
+        }
+        .items-list {
+            padding: 25px 30px;
+            background: white;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .item-card {
+            background: #F5F1ED;
+            border: 1.5px solid #E8DDD5;
+            padding: 15px 18px;
+            border-radius: 12px;
+        }
+        .item-card:hover {
+            background: white;
+            box-shadow: 0 6px 20px rgba(195, 138, 126, 0.2);
+            border-color: #C38A7E;
+        }
+        .item-number {
+            display: inline-block;
+            min-width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #C38A7E 0%, #D4B5A8 100%);
+            color: white;
+            border-radius: 8px;
+            text-align: center;
+            line-height: 28px;
+            font-size: 13px;
+            font-weight: 700;
+            font-family: 'Cairo', sans-serif;
+            margin-left: 10px;
+            padding: 0 8px;
+        }
+        .item-title {
+            font-size: 15px;
+            color: #A0937E;
+            font-weight: 700;
+            margin-bottom: 6px;
+            font-family: 'Cairo', sans-serif;
+        }
+        .item-text {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #2D2D2D;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 0;
+            padding: 35px;
+            border-top: 2px solid #E8DDD5;
+            background: #F5F1ED;
+            border-radius: 0 0 20px 20px;
+        }
+        .footer-text {
+            font-size: 17px;
+            color: #2D2D2D;
+            line-height: 1.8;
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
+        .tiktok-handle {
+            font-size: 15px;
+            color: #C38A7E;
+            font-family: 'Cairo', sans-serif;
+            font-weight: 600;
+            background: white;
+            padding: 10px 22px;
+            border-radius: 10px;
+            display: inline-block;
+            border: 2px solid #E8DDD5;
+        }
+        @media (max-width: 968px) {
+            .items-list {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 480px) {
+            .title {
+                font-size: 28px;
+            }
+            .section-header h2 {
+                font-size: 17px;
+            }
+            .item-text, .section-intro {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <svg class="logo" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <g transform="translate(100, 100)">
+                    <path d="M -30 -35 L -10 -35 L -10 -15 L 10 -15 L 10 5 L 30 5 L 30 25 L 10 25 L 10 35 L -10 35 L -10 15 L -30 15 Z" fill="#FFFFFF" opacity="0.95"/>
+                    <path d="M -20 -25 L -5 -25 L -5 -10 L 5 -10 L 5 0 L 20 0 L 20 15 L 5 15 L 5 25 L -5 25 L -5 10 L -20 10 Z" fill="#F5F1ED" opacity="0.85"/>
+                    <circle cx="-30" cy="-35" r="4" fill="#FFFFFF"/>
+                    <circle cx="30" cy="5" r="4" fill="#FFFFFF"/>
+                    <circle cx="10" cy="35" r="4" fill="#FFFFFF"/>
+                    <circle cx="-10" cy="15" r="4" fill="#FFFFFF"/>
+                </g>
+            </svg>
+            <h1 class="title">الصلاة</h1>
+            <p class="subtitle">تعلّم الصلاة الصحيحة كما صلّاها النبي ﷺ</p>
+        </div>
+        <div class="section-container">
+            <div class="section-header"><h2>صلاة الضحى</h2></div>
+            <div class="section-intro">سنةٌ بعد إشراق، صدقةٌ دون إنفاق، حصادٌ لحسناتِ لا تعد</div>
+            <div class="items-list">
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>فضلها</div>
+                    <div class="item-text">وصفها الرسول بأنها صلاة الأوابين، صدقة عن جميع مفاصل الجسم</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>وقتها</div>
+                    <div class="item-text">من بعد ارتفاع الشمس قيد رمح (ربع ساعة) وحتى قبيل أذان الظهر بربع ساعة</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>عدد ركعاتها</div>
+                    <div class="item-text">أقلها ركعتان، وأفضلها ثمان ركعات، يسلم من كل ركعتين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>طريقتها</div>
+                    <div class="item-text">تؤدى مثل الصلاة العادية، يقرأ الفاتحة وما تيسر من القرآن في كل ركعة</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-container">
+            <div class="section-header"><h2>صلاة الوتر</h2></div>
+            <div class="section-intro">اقرب مايكون الرب من العبد في جوف الليل الآخر، فإن استطعت ان تكون ممن يذكر الله في تلك الساعة، فكن!</div>
+            <div class="items-list">
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>فضلها</div>
+                    <div class="item-text">أوصى بها النبي ﷺ أصحابه، وقال: «إن الله وتر يحب الوتر»</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>وقتها</div>
+                    <div class="item-text">من بعد صلاة العشاء إلى طلوع الفجر، والأفضل آخر الليل</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>عدد ركعاتها</div>
+                    <div class="item-text">أقلها ركعة واحدة، وأكثرها 11 ركعة، والأفضل 3 ركعات</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>كيفيتها</div>
+                    <div class="item-text">يصلي ركعتين ركعتين ثم يوتر بواحدة، أو يصلي الثلاث متصلة بتشهد واحد</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">•</span>دعاء القنوت</div>
+                    <div class="item-text">يُسن الدعاء في الوتر بعد الرفع من الركوع: «اللهم اهدني فيمن هديت...»</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-container">
+            <div class="section-header"><h2>شروط الصلاة</h2></div>
+            <div class="section-intro">ما يلزم توفره قبل الصلاة ولا تصح بدونها</div>
+            <div class="items-list">
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">1</span>الإسلام</div>
+                    <div class="item-text">أن يكون المصلي مسلماً</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">2</span>العقل</div>
+                    <div class="item-text">أن يكون عاقلاً، فلا تجب على المجنون</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">3</span>التمييز</div>
+                    <div class="item-text">يُؤمر الصبي بالصلاة لسبع، ويُضرب عليها لعشر</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">4</span>الطهارة من الحدث</div>
+                    <div class="item-text">رفع الحدث الأصغر بالوضوء، والأكبر بالغسل</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">5</span>الطهارة من النجاسة</div>
+                    <div class="item-text">طهارة البدن والثوب والمكان</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">6</span>ستر العورة</div>
+                    <div class="item-text">عورة الرجل من السرة للركبة، والمرأة كلها إلا الوجه والكفين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">7</span>دخول الوقت</div>
+                    <div class="item-text">﴿إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا﴾</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">8</span>استقبال القبلة</div>
+                    <div class="item-text">التوجه للكعبة، إلا لعذر كالخوف أو السفر</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">9</span>النية</div>
+                    <div class="item-text">القصد بالقلب، ولا تُنطق باللسان</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-container">
+            <div class="section-header"><h2>أركان الصلاة</h2></div>
+            <div class="section-intro">أفعال أساسية لا تصح الصلاة إلا بها</div>
+            <div class="items-list">
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">1</span>القيام في الفرض للقادر</div>
+                    <div class="item-text">الوقوف في الصلاة المفروضة لمن قدر</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">2</span>تكبيرة الإحرام</div>
+                    <div class="item-text">"الله أكبر" عند الدخول في الصلاة</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">3</span>قراءة الفاتحة</div>
+                    <div class="item-text">في كل ركعة «لا صلاة لمن لم يقرأ بفاتحة الكتاب»</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">4</span>الركوع</div>
+                    <div class="item-text">الانحناء بحيث تصل اليدان للركبتين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">5</span>الرفع من الركوع</div>
+                    <div class="item-text">الاعتدال قائماً بعد الركوع</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">6</span>السجود على الأعضاء السبعة</div>
+                    <div class="item-text">الجبهة والأنف، الكفين، الركبتين، أطراف القدمين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">7</span>الرفع من السجود</div>
+                    <div class="item-text">الجلوس بين السجدتين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">8</span>الجلسة بين السجدتين</div>
+                    <div class="item-text">الجلوس مع الطمأنينة</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">9</span>الطمأنينة في جميع الأركان</div>
+                    <div class="item-text">السكون والاستقرار في كل ركن</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">10</span>التشهد الأخير</div>
+                    <div class="item-text">قراءة التحيات في الجلسة الأخيرة</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">11</span>الجلوس للتشهد الأخير</div>
+                    <div class="item-text">الجلوس في آخر الصلاة</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">12</span>الصلاة على النبي ﷺ</div>
+                    <div class="item-text">في التشهد الأخير</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">13</span>التسليمتان</div>
+                    <div class="item-text">السلام عن اليمين ثم اليسار</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">14</span>الترتيب بين الأركان</div>
+                    <div class="item-text">أداء الأركان بترتيبها الوارد</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-container">
+            <div class="section-header"><h2>واجبات الصلاة</h2></div>
+            <div class="section-intro">من تركها سهواً سجد للسهو، عمداً بطلت صلاته</div>
+            <div class="items-list">
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">1</span>التكبيرات غير الإحرام</div>
+                    <div class="item-text">تكبيرات الانتقال بين الأركان</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">2</span>سمع الله لمن حمده</div>
+                    <div class="item-text">للإمام والمنفرد عند الرفع من الركوع</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">3</span>ربنا ولك الحمد</div>
+                    <div class="item-text">للجميع بعد الاعتدال من الركوع</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">4</span>سبحان ربي العظيم</div>
+                    <div class="item-text">في الركوع مرة على الأقل</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">5</span>سبحان ربي الأعلى</div>
+                    <div class="item-text">في السجود مرة على الأقل</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">6</span>رب اغفر لي</div>
+                    <div class="item-text">بين السجدتين</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">7</span>التشهد الأول</div>
+                    <div class="item-text">بعد الركعة الثانية</div>
+                </div>
+                <div class="item-card">
+                    <div class="item-title"><span class="item-number">8</span>الجلوس للتشهد الأول</div>
+                    <div class="item-text">بعد الركعة الثانية</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p class="footer-text">أسأل الله أن يتقبل صلاتك<br>ويجعلها خالصة لوجهه الكريم<br>وأن ينفعك بهذا العلم</p>
+            <div class="tiktok-handle">tik tok: e.i3l</div>
+        </div>
+    </div>
+</body>
+</html>
